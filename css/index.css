@@ -12,6 +12,16 @@
   --text-color:#777; 
 }
 /* end variables */
+/* start scroll-div */
+.scroll-div{
+  position: fixed; 
+  z-index: 100000;
+  top: 0; 
+  left: 0; 
+  background-color: var(--main-color);
+  height: 5px;
+}
+/* end scroll-div */
 /* start special header */
 .special-header{
   text-transform: uppercase;
